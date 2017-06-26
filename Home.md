@@ -1,1 +1,1 @@
-Welcome to the Jin wiki!
+Welcome to the Jin wiki!1
